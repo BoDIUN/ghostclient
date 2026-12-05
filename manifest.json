@@ -1,9 +1,9 @@
 {
   "launcher": {
-    "version": "1.3.3",
-    "size": 84562390,
-    "sha256": "9cd4300521f04459587426ca80f6630d529e6e79189c8467d6d11604ba82d117",
-    "url": "https://github.com/BoDIUN/ghostclient/releases/download/v1.3.3/GhostClientLauncher-1.3.3-win-x64.zip"
+    "version": "1.3.4",
+    "size": 84562394,
+    "sha256": "00b63317618aae348ab61367f4aa0970249cedbc5cd559875df97f0a26eea4df",
+    "url": "https://github.com/BoDIUN/ghostclient/releases/download/v1.3.4/GhostClientLauncher-1.3.4-win-x64.zip"
   },
-  "message": "GhostClient Launcher 1.3.3"
+  "message": "GhostClient Launcher 1.3.4"
 }
